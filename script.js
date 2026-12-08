@@ -212,7 +212,7 @@ function projectFromJsonLd(item) {
         imgAlt: item.imageAlt || `${item.name} project preview`,
         imgLink: item.url,
         description: item.description,
-        features: item.featureList || item.keywords || [],
+        features: item.featureList || [],
         pLinks: links.map(link => [link.url, link.icon || "", link.label || link.name || "View project"])
     };
 }
