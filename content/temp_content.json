@@ -1,114 +1,144 @@
 {
-    "skills": 
-    {
-        "fluencyLevels": ["beginner", "intermediate", "advanced", "native"], 
-        "languages": 
-        [
+    "skills": {
+        "fluencyLevels": [
+            "beginner",
+            "intermediate",
+            "advanced",
+            "native"
+        ],
+        "languages": [
             {
-            "lang": "English",
-            "fluency": 3,
-            "flag": "american_flag.svg"
+                "lang": "English",
+                "fluency": 3,
+                "flag": "american_flag.svg"
             },
             {
-            "lang": "Mandarin Chinese",
-            "fluency": 0,
-            "flag": "taiwan_flag.svg"
+                "lang": "Mandarin Chinese",
+                "fluency": 0,
+                "flag": "taiwan_flag.svg"
             }
         ],
-
-        "technologies":
-        [
+        "technologies": [
             {
-            "img": "figma.svg",
-            "name": "Figma",
-            "category": "design"
+                "img": "figma.svg",
+                "name": "Figma",
+                "category": "design"
             },
             {
-            "img": "html.svg",
-            "name": "HTML",
-            "category": "frontend"
+                "img": "html.svg",
+                "name": "HTML",
+                "category": "frontend"
             },
             {
-            "img": "javascript.svg",
-            "name": "Javascript",
-            "category": "backend"
+                "img": "javascript.svg",
+                "name": "JavaScript",
+                "category": "backend"
             },
             {
-            "img": "typescript.svg",
-            "name": "Typescript",
-            "category": "backend"
+                "img": "typescript.svg",
+                "name": "TypeScript",
+                "category": "backend"
+            },
+            {
+                "img": "",
+                "name": "Python",
+                "category": "backend"
+            },
+            {
+                "img": "",
+                "name": "C++",
+                "category": "backend"
+            },
+            {
+                "img": "",
+                "name": "PyTorch",
+                "category": "backend"
+            },
+            {
+                "img": "",
+                "name": "Torchaudio",
+                "category": "backend"
+            },
+            {
+                "img": "",
+                "name": "Librosa",
+                "category": "backend"
+            },
+            {
+                "img": "",
+                "name": "Git/GitHub",
+                "category": "backend"
+            },
+            {
+                "img": "",
+                "name": "QA/Testing",
+                "category": "backend"
+            },
+            {
+                "img": "",
+                "name": "System Debugging",
+                "category": "backend"
             }
         ],
-
-        "certifications":
-        [
-            
+        "certifications": [
+            {
+                "name": "TOCFL A1 (Mandarin)",
+                "year": 0
+            }
         ]
     },
-
-    "projects": 
-    [
-        
-    ],
-
-    "exp_edu":
-    {
-        "experience":
-        [
+    "projects": [],
+    "exp_edu": {
+        "experience": [
             {
-            "title": "Tulane Technology Connection",
-            "start_date": 2023,
-            "end_date": 2024,
-            "city": "New Orleans",
-            "country": "USA",
-            "position": "IT Specialist",
-            "summary": "Provided technology consultation and sales support for students and faculty, helping them evaluate Mac, iPad, and Dell products based on their academic and professional needs. Translated technical specifications and pricing into clear recommendations, processed orders through the PIMS POS system, and prepared Excel reports for vendor coordination. Developed strong communication, product knowledge, and customer trust in high-value purchasing decisions.",
-            "duties": 
-                [
-                "Gathered and submitted Excel reports to major companies such as Apple.",
-                "Used the PIMS POS system for sales, quotes receiving and creating purchase orders.",
-                "Guided students and faculty in making technology purchase decisions for Mac, iPad and Dell products.",
-                "Gained solid comprehension of various Macintosh models and Dell laptops."
+                "title": "Tulane Technology Connection",
+                "start_date": 2023,
+                "end_date": 2024,
+                "city": "New Orleans",
+                "country": "USA",
+                "position": "IT Specialist",
+                "summary": "Provided technology consultation and sales support for students and faculty, helping them evaluate Mac, iPad, and Dell products based on their academic and professional needs. Translated technical specifications and pricing into clear recommendations, processed orders through the PIMS POS system, and prepared Excel reports for vendor coordination. Developed strong communication, product knowledge, and customer trust in high-value purchasing decisions.",
+                "duties": [
+                    "Gathered and submitted Excel reports to major companies such as Apple.",
+                    "Used the PIMS POS system for sales, quotes receiving and creating purchase orders.",
+                    "Guided students and faculty in making technology purchase decisions for Mac, iPad and Dell products.",
+                    "Gained solid comprehension of various Macintosh models and Dell laptops."
                 ]
             },
             {
-            "title": "Pontchartrain Partners",
-            "start_date": 2017,
-            "end_date": 2022,
-            "city": "New Orleans",
-            "country": "USA",
-            "position": "Maintenance",
-            "summary": "Served as the primary maintenance lead for the headquarters of a construction firm, overseeing daily facility upkeep and minor repairs. From landscaping to hands-on problem solving, I was responsible for keeping the building safe, functional, and presentable. The role strengthened my consistency, independence, and appreciation for the quiet discipline required to keep operations running smoothly.",
-            "duties": 
-                [
-                "Maintained cleanliness and orderliness of both inside and outside of the building by cutting grass, collecting trash and debris around the building, cleaning restrooms, caring for plants, and mopping floors.",
-                "Performed light maintenance such as fixing leaking toilets."
+                "title": "Pontchartrain Partners",
+                "start_date": 2017,
+                "end_date": 2022,
+                "city": "New Orleans",
+                "country": "USA",
+                "position": "Maintenance",
+                "summary": "Served as the primary maintenance lead for the headquarters of a construction firm, overseeing daily facility upkeep and minor repairs. From landscaping to hands-on problem solving, I was responsible for keeping the building safe, functional, and presentable. The role strengthened my consistency, independence, and appreciation for the quiet discipline required to keep operations running smoothly.",
+                "duties": [
+                    "Maintained cleanliness and orderliness of both inside and outside of the building by cutting grass, collecting trash and debris around the building, cleaning restrooms, caring for plants, and mopping floors.",
+                    "Performed light maintenance such as fixing leaking toilets."
                 ]
             },
             {
-            "title": "Canal Street Veterinary Hospital",
-            "start_date": 2015,
-            "end_date": 2017,
-            "city": "New Orleans",
-            "country": "USA",
-            "position": "Veterinary Assistant",
-            "summary": "Assisted with animal care during recovery, exams, and surgeries, gaining early experience working in a medical environment where calmness and attention to detail mattered. The role was hands-on and demanding, teaching me steadiness, empathy, and how to stay focused under pressure.",
-            "duties": 
-                [
-                "Cared for sick and injured dogs and cats by feeding, walking, and bathing them.",
-                "Assisted doctor in exams and surgeries."
+                "title": "Canal Street Veterinary Hospital",
+                "start_date": 2015,
+                "end_date": 2017,
+                "city": "New Orleans",
+                "country": "USA",
+                "position": "Veterinary Assistant",
+                "summary": "Assisted with animal care during recovery, exams, and surgeries, gaining early experience working in a medical environment where calmness and attention to detail mattered. The role was hands-on and demanding, teaching me steadiness, empathy, and how to stay focused under pressure.",
+                "duties": [
+                    "Cared for sick and injured dogs and cats by feeding, walking, and bathing them.",
+                    "Assisted doctor in exams and surgeries."
                 ]
             }
         ],
-
-        "education":
-        [
+        "education": [
             {
-            "title": "Yuan Ze University",
-            "degree": "International Bachelor's of Informatics",
-            "est_date": 2028,
-            "city": "Taoyuan",
-            "country": "Taiwan"
+                "title": "Yuan Ze University",
+                "degree": "International Bachelor's of Informatics",
+                "est_date": 2028,
+                "city": "Taoyuan",
+                "country": "Taiwan"
             }
         ]
     }

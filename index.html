@@ -3,56 +3,101 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="description" content="Asiah Crutchfield (孫賽亞) is an Informatics student at Yuan Ze University in Taoyuan, Taiwan, building full-stack web apps, applied AI speech/audio pipelines, and interactive prototypes. Holds Taiwan student work permit.">
+    <meta name="author" content="Asiah Crutchfield">
+    <link rel="alternate" hreflang="en" href="https://asiahcrutchfield.com/?lang=en">
+    <link rel="alternate" hreflang="zh" href="https://asiahcrutchfield.com/?lang=zh">
+    <link rel="canonical" href="https://asiahcrutchfield.com/?lang=en">
+    <meta property="og:title" content="Asiah Crutchfield (孫賽亞) — Full-Stack & Applied AI Software Engineer in Taiwan">
+    <meta property="og:description" content="Asiah Crutchfield (孫賽亞) is an Informatics student at Yuan Ze University in Taoyuan, Taiwan, building full-stack web apps, applied AI speech/audio pipelines, and interactive prototypes. Holds Taiwan student work permit.">
+    <meta property="og:image" content="https://asiahcrutchfield.com/images/meta/og_image/og_image.png">
+    <meta property="og:url" content="https://asiahcrutchfield.com/?lang=en">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Asiah Crutchfield (孫賽亞) — Full-Stack & Applied AI Software Engineer in Taiwan">
+    <meta name="twitter:description" content="Asiah Crutchfield (孫賽亞) is an Informatics student at Yuan Ze University in Taoyuan, Taiwan, building full-stack web apps, applied AI speech/audio pipelines, and interactive prototypes. Holds Taiwan student work permit.">
+    <meta name="twitter:image" content="https://asiahcrutchfield.com/images/meta/og_image/og_image.png">
+    <title>Asiah Crutchfield (孫賽亞) — Full-Stack & Applied AI Software Engineer in Taiwan</title>
+    <script>
+(() => {
+    const seo = {
+        en: { title: "Asiah Crutchfield (孫賽亞) — Full-Stack & Applied AI Software Engineer in Taiwan", description: "Asiah Crutchfield (孫賽亞) is an Informatics student at Yuan Ze University in Taoyuan, Taiwan, building full-stack web apps, applied AI speech/audio pipelines, and interactive prototypes. Holds Taiwan student work permit." },
+        zh: { title: "孫賽亞 Asiah Crutchfield — 台灣全端與應用 AI 軟體工程師 | 元智大學資訊學程", description: "孫賽亞（Asiah Crutchfield），就讀於台灣桃園元智大學資訊工程學系，專注於全端開發、應用人工智慧／音訊處理與系統除錯專案，持有台灣外籍學生工作證。" }
+    };
+    const requested = new URLSearchParams(window.location.search).get("lang");
+    if (requested !== "en" && requested !== "zh") return;
+    const localized = seo[requested];
+    document.documentElement.lang = requested;
+    document.title = localized.title;
+    document.querySelector('meta[name="description"]').content = localized.description;
+    document.querySelector('meta[property="og:title"]').content = localized.title;
+    document.querySelector('meta[property="og:description"]').content = localized.description;
+    document.querySelector('meta[property="og:url"]').content = `https://asiahcrutchfield.com/?lang=${requested}`;
+    document.querySelector('meta[name="twitter:title"]').content = localized.title;
+    document.querySelector('meta[name="twitter:description"]').content = localized.description;
+    document.querySelector('link[rel="canonical"]').href = `https://asiahcrutchfield.com/?lang=${requested}`;
+})();
+</script>
     <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "id": "https://asiahcrutchfield.com/#person",
+    "name": "Asiah Crutchfield",
+    "gender": "Male",
+    "image": "https://asiahcrutchfield.com/images/profile_pics/profile_pic-2.png",
+    "alternateName": "孫賽亞",
+    "url": "https://asiahcrutchfield.com/",
+    "knowsAbout": [
+        "Web Development",
+        "Full Stack Development",
+        "Language Learning Technology",
+        "AI Systems",
+        "Learning Systems",
+        "Software Development"
+    ],
+    "knowsLanguage": [
         {
-            "@context": "https://schema.org",
-            "@type": "Person",
-            "id": "https://asiahcrutchfield.com/#person",
-            "name": "Asiah Crutchfield",
-            "gender": "Male",
-            "image": "https://asiahcrutchfield.com/images/profile_pics/profile_pic-2.png",
-            "alternateName": "孫賽亞",
-            "url": "https://asiahcrutchfield.com/",
-            "knowsAbout": ["Web Development", "Full Stack Development", 
-                "Language Learning Technology", "AI Systems", "Learning Systems", "Software Development"],
-            "knowsLanguage": [
-                {
-                    "@type": "Language",
-                    "name": "English",
-                    "alternateName": "en-US"
-                },
-
-                {
-                    "@type": "Language",
-                    "name": "Mandarin Chinese",
-                    "alternateName": "zh-TW"
-                }
-            ],
-            "alumniOf": {
-                "@type": "CollegeOrUniversity",
-                "name": "Yuan Ze University"
-            },
-            "sameAs": 
-            [
-                "https://github.com/asiahcrutchfield",
-                "https://www.linkedin.com/in/asiahcrutchfield/",
-                "https://www.instagram.com/asiahcrutchfield/",
-                "https://x.com/AsiahCrutch",
-                "https://www.douyin.com/user/MS4wLjABAAAALsE5okv65xcul48vgkw9Qs05ue1iLdSCRJa0rQlReHY",
-                "https://www.rednote.com/user/profile/66dca99a000000001d03060f",
-                "https://www.reddit.com/user/AsiahCrutchfield/",
-                "https://www.youtube.com/@AsiahCrutchfield",
-                "https://www.tiktok.com/@asiah_crutchfield",
-                "https://linktr.ee/asiahcrutchfield",
-                "https://www.facebook.com/profile.php?id=61592101893797",
-                "https://www.threads.com/@asiahcrutchfield"
-            ]
+            "@type": "Language",
+            "name": "English",
+            "alternateName": "en-US"
+        },
+        {
+            "@type": "Language",
+            "name": "Mandarin Chinese",
+            "alternateName": "zh-TW"
         }
-    </script>
+    ],
+    "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Yuan Ze University"
+    },
+    "sameAs": [
+        "https://github.com/asiahcrutchfield",
+        "https://www.linkedin.com/in/asiahcrutchfield",
+        "https://www.instagram.com/asiahcrutchfield/",
+        "https://x.com/AsiahCrutch",
+        "https://www.douyin.com/user/MS4wLjABAAAALsE5okv65xcul48vgkw9Qs05ue1iLdSCRJa0rQlReHY",
+        "https://www.rednote.com/user/profile/66dca99a000000001d03060f",
+        "https://www.reddit.com/user/AsiahCrutchfield/",
+        "https://www.youtube.com/@AsiahCrutchfield",
+        "https://www.tiktok.com/@asiah_crutchfield",
+        "https://linktr.ee/asiahcrutchfield",
+        "https://www.facebook.com/profile.php?id=61592101893797",
+        "https://www.threads.com/@asiahcrutchfield"
+    ],
+    "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Yuan Ze University"
+    },
+    "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Taoyuan",
+        "addressCountry": "Taiwan"
+    }
+}
+</script>
 </head>
-
 <body>
 </body>
-
 </html>
