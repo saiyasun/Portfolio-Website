@@ -184,7 +184,8 @@ async function buildTech() {
 
         techName.textContent = tech.name
             techName.dataset.i18n = `skills.technologies.${index}.name`
-        techImg.src = `images/icons/tech/${tech.img}`
+        techImg.hidden = !tech.img
+        if (tech.img) techImg.src = `images/icons/tech/${tech.img}`
 
         // save English default
         techName.dataset.i18nDefault = tech.name
@@ -196,7 +197,9 @@ async function buildTech() {
         const cloneO = techTemplate.content.cloneNode(true);
 
         cloneO.querySelector(".tech-name").textContent = tech.name
-        cloneO.querySelector(".tech-img").src = `images/icons/tech/${tech.img}`
+        const orderedTechImg = cloneO.querySelector(".tech-img")
+        orderedTechImg.hidden = !tech.img
+        if (tech.img) orderedTechImg.src = `images/icons/tech/${tech.img}`
 
         const targetList = techCategoryMap[tech.category]
 
@@ -227,7 +230,8 @@ async function buildCerts() {
 
         certName.textContent = cert.name
             certName.dataset.i18n = `skills.certifications.${index}.name`
-        certDate.textContent = cert.year != 0 ? cert.year : "in progress"
+        certDate.textContent = cert.year || ""
+        certDate.hidden = !cert.year
 
         // save English defaults
         certName.dataset.i18nDefault = cert.name
@@ -582,11 +586,27 @@ function swapNames(lang) {
 }
 
 function titleSwap(lang) {
-    if (lang == 'zh') {
-        document.title = `${zhName} | ${enName}`
-    } else {
-        document.title = htmlTitle
+    const seo = {
+        en: {
+            title: "Asiah Crutchfield (孫賽亞) — Full-Stack & Applied AI Software Engineer in Taiwan",
+            description: "Asiah Crutchfield (孫賽亞) is an Informatics student at Yuan Ze University in Taoyuan, Taiwan, building full-stack web apps, applied AI speech/audio pipelines, and interactive prototypes. Holds Taiwan student work permit.",
+            canonical: "https://asiahcrutchfield.com/?lang=en"
+        },
+        zh: {
+            title: "孫賽亞 Asiah Crutchfield — 台灣全端與應用 AI 軟體工程師 | 元智大學資訊學程",
+            description: "孫賽亞（Asiah Crutchfield），就讀於台灣桃園元智大學資訊工程學系，專注於全端開發、應用人工智慧／音訊處理與系統除錯專案，持有台灣外籍學生工作證。",
+            canonical: "https://asiahcrutchfield.com/?lang=zh"
+        }
     }
+    const localized = seo[lang] || seo.en
+    document.title = localized.title
+    document.querySelector('meta[name="description"]')?.setAttribute("content", localized.description)
+    document.querySelector('meta[property="og:title"]')?.setAttribute("content", localized.title)
+    document.querySelector('meta[property="og:description"]')?.setAttribute("content", localized.description)
+    document.querySelector('meta[property="og:url"]')?.setAttribute("content", localized.canonical)
+    document.querySelector('meta[name="twitter:title"]')?.setAttribute("content", localized.title)
+    document.querySelector('meta[name="twitter:description"]')?.setAttribute("content", localized.description)
+    document.querySelector('link[rel="canonical"]')?.setAttribute("href", localized.canonical)
 }
 
 function faviconSwap(lang) {

@@ -83,7 +83,11 @@ const sitemapPosts = posts.filter((post) => isPublished(post?.published?.uploade
 
 const urls = [
     {
-        loc: `${siteUrl}/`,
+        loc: `${siteUrl}/?lang=en`,
+        lastmod: dateOnly(),
+    },
+    {
+        loc: `${siteUrl}/?lang=zh`,
         lastmod: dateOnly(),
     },
     {
@@ -115,6 +119,7 @@ ${urls.map((url) => `    <url>
 await writeFile(outputPath, sitemap, "utf8");
 await writeFile(robotsPath, `User-agent: *
 Allow: /
+Disallow: /docs/
 
 Sitemap: ${siteUrl}/sitemap.xml
 `, "utf8");

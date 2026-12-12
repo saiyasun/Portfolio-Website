@@ -24,12 +24,12 @@ const rootFiles = [
     "script.js",
     "universal.js",
     "CNAME",
+    "robots.txt",
 ];
 
 const rootDirs = [
     "components",
     "content",
-    "docs",
     "images",
     "resources",
     "translations",
@@ -65,6 +65,15 @@ for (const file of blogFiles) {
 
 for (const dir of blogDirs) {
     await copyIfExists(dir);
+}
+
+await mkdir(path.join(distDir, "docs"), { recursive: true });
+
+for (const resume of [
+    "docs/Asiah_Crutchfield_Resume.pdf",
+    "docs/Asiah_Crutchfield_Resume_ZH.pdf",
+]) {
+    await copyIfExists(resume);
 }
 
 console.log("Copied static files to dist.");
